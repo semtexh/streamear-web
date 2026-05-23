@@ -3,330 +3,183 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - StreamEar</title>
+    <title>Terms of Use — StreamEar</title>
+    <meta name="description" content="StreamEar Terms of Use for iOS, iPadOS, macOS, tvOS, Android. Subscription terms, EULA, liability, governing law.">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        :root {
+            --bg: #050C1A;
+            --panel: #0D1B35;
+            --text: #ffffff;
+            --muted: #8899BB;
+            --accent: #F5821F;
+            --link: #5AC8FA;
+            --border: rgba(74, 107, 170, 0.2);
         }
-        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+            font-family: 'IBM Plex Mono', monospace, system-ui;
+            background: var(--bg);
+            color: var(--text);
             line-height: 1.6;
-            color: #1d1d1f;
-            background: #f5f5f7;
-            padding: 20px;
+            padding: 40px 20px;
         }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: white;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        .container { max-width: 820px; margin: 0 auto; }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
         }
-        
         h1 {
-            font-size: 36px;
-            font-weight: 700;
-            margin-bottom: 10px;
-            color: #1d1d1f;
-        }
-        
-        .last-updated {
-            color: #86868b;
-            font-size: 14px;
-            margin-bottom: 30px;
-        }
-        
-        h2 {
-            font-size: 24px;
+            font-size: 28px;
             font-weight: 600;
-            margin-top: 40px;
-            margin-bottom: 15px;
-            color: #1d1d1f;
-        }
-        
-        h3 {
-            font-size: 18px;
-            font-weight: 600;
-            margin-top: 25px;
-            margin-bottom: 12px;
-            color: #1d1d1f;
-        }
-        
-        p {
-            margin-bottom: 15px;
-            color: #1d1d1f;
-        }
-        
-        ul {
-            margin-bottom: 15px;
-            margin-left: 20px;
-        }
-        
-        li {
             margin-bottom: 8px;
-            color: #1d1d1f;
         }
-        
-        a {
-            color: #0071e3;
-            text-decoration: none;
+        .subtitle { color: var(--muted); font-size: 13px; }
+        h2 {
+            font-size: 18px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--accent);
         }
-        
-        a:hover {
-            text-decoration: underline;
+        p, ul { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+        ul { padding-left: 24px; }
+        li { margin-bottom: 6px; }
+        a { color: var(--link); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        strong { color: var(--text); }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
         }
-        
-        .warning {
-            background: #fff3cd;
-            border-left: 4px solid #ffc107;
-            padding: 15px;
-            margin: 20px 0;
+        .footer a { margin: 0 10px; }
+        .important {
+            background: rgba(245, 130, 31, 0.08);
+            border-left: 3px solid var(--accent);
+            padding: 14px;
+            margin: 16px 0;
             border-radius: 4px;
         }
-        
-        .highlight {
-            background: #f5f5f7;
-            padding: 15px;
-            border-radius: 8px;
-            margin: 20px 0;
-        }
-        
-        @media (max-width: 768px) {
-            .container {
-                padding: 20px;
-            }
-            
-            h1 {
-                font-size: 28px;
-            }
-            
-            h2 {
-                font-size: 20px;
-            }
-        }
+        .important p { color: var(--text); margin: 0; font-size: 13px; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Terms of Service</h1>
-        <p class="last-updated">Last Updated: April 18, 2026</p>
-        
-        <p>Please read these Terms of Service ("Terms") carefully before using the StreamEar mobile application ("App"). By accessing or using the App, you agree to be bound by these Terms.</p>
-        
-        <h2>1. Acceptance of Terms</h2>
-        
-        <p>By downloading, installing, or using StreamEar, you acknowledge that you have read, understood, and agree to be bound by these Terms and our Privacy Policy. If you do not agree, do not use the App.</p>
-        
-        <h2>2. Description of Service</h2>
-        
-        <p>StreamEar is a real-time global news and emergency alert system that:</p>
-        <ul>
-            <li>Aggregates publicly available information from news sources, social media, and emergency systems</li>
-            <li>Delivers audio and push notifications for breaking news and critical events</li>
-            <li>Provides pattern detection and trend analysis of global events</li>
-            <li>Offers customizable region-based filtering and alert preferences</li>
-        </ul>
-        
-        <div class="warning">
-            <p><strong>⚠️ Important Notice:</strong> StreamEar is an informational tool for situational awareness. It is NOT intended as a primary source for emergency response, life-safety decisions, or official government alerts. Always verify critical information through official sources.</p>
-        </div>
-        
-        <h2>3. Free Access During Beta</h2>
-        
-        <p>StreamEar is currently offered free of charge during our beta period. We reserve the right to introduce paid features or subscriptions in the future with advance notice to users.</p>
-        
-        <h2>4. User Responsibilities</h2>
-        
-        <h3>4.1 Eligibility</h3>
-        <p>You must be at least 13 years old to use StreamEar. By using the App, you represent that you meet this age requirement.</p>
-        
-        <h3>4.2 Acceptable Use</h3>
-        <p>You agree to use StreamEar only for lawful purposes. You will NOT:</p>
-        <ul>
-            <li>Use the App to spread misinformation or incite violence</li>
-            <li>Attempt to reverse engineer, decompile, or hack the App</li>
-            <li>Scrape, copy, or redistribute App content for commercial purposes</li>
-            <li>Interfere with the App's servers or networks</li>
-            <li>Use automated systems (bots, scrapers) to access the App</li>
-            <li>Violate any applicable laws or regulations</li>
-        </ul>
-        
-        <h3>4.3 Account Security</h3>
-        <p>You are responsible for maintaining the security of your device and any data stored locally by the App. Use device passcodes, biometric authentication, and keep your iOS up to date.</p>
-        
-        <h2>5. Content and Accuracy</h2>
-        
-        <h3>5.1 Third-Party Content</h3>
-        <p>StreamEar aggregates content from third-party sources (news agencies, social media, public feeds). We do not create, endorse, or verify the accuracy of this content.</p>
-        
-        <h3>5.2 No Warranty of Accuracy</h3>
-        <p><strong>Alerts and information are provided "AS IS."</strong> We make no guarantees regarding:</p>
-        <ul>
-            <li>Accuracy, completeness, or timeliness of alerts</li>
-            <li>Availability or reliability of the service</li>
-            <li>Freedom from errors, bugs, or interruptions</li>
-        </ul>
-        
-        <h3>5.3 AI-Generated Content</h3>
-        <p>StreamEar uses AI (Google Gemini) to classify, translate, and summarize alerts. AI-generated content may contain errors or biases. Always verify important information through multiple sources.</p>
-        
-        <h2>6. Intellectual Property</h2>
-        
-        <h3>6.1 Our Rights</h3>
-        <p>StreamEar and its original content, features, and functionality are owned by us and protected by international copyright, trademark, and other intellectual property laws.</p>
-        
-        <h3>6.2 Third-Party Content</h3>
-        <p>News articles, social media posts, and other aggregated content remain the property of their respective owners. StreamEar displays this content under fair use for informational purposes.</p>
-        
-        <h3>6.3 User License</h3>
-        <p>We grant you a limited, non-exclusive, non-transferable license to use the App for personal, non-commercial purposes.</p>
-        
-        <h2>7. Disclaimer of Warranties</h2>
-        
-        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, STREAMEAR IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:</p>
-        <ul>
-            <li>Warranties of merchantability or fitness for a particular purpose</li>
-            <li>Accuracy, reliability, or availability of the service</li>
-            <li>Uninterrupted, secure, or error-free operation</li>
-            <li>Freedom from viruses or harmful components</li>
-        </ul>
-        
-        <h2>8. Limitation of Liability</h2>
-        
-        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE SHALL NOT BE LIABLE FOR:</p>
-        <ul>
-            <li>Any indirect, incidental, special, consequential, or punitive damages</li>
-            <li>Loss of profits, data, use, or goodwill</li>
-            <li>Service interruptions, delays, or errors</li>
-            <li>Decisions made based on App content</li>
-            <li>Third-party content or actions</li>
-        </ul>
-        
-        <p>OUR TOTAL LIABILITY SHALL NOT EXCEED $100 USD OR THE AMOUNT YOU PAID US IN THE LAST 12 MONTHS (WHICHEVER IS GREATER).</p>
-        
-        <h2>9. Indemnification</h2>
-        
-        <p>You agree to indemnify and hold harmless StreamEar, its affiliates, and personnel from any claims, damages, or expenses arising from:</p>
-        <ul>
-            <li>Your use of the App</li>
-            <li>Violation of these Terms</li>
-            <li>Violation of any rights of another party</li>
-            <li>Your negligence or misconduct</li>
-        </ul>
-        
-        <h2>10. Emergency Situations</h2>
-        
-        <div class="warning">
-            <p><strong>⚠️ CRITICAL DISCLAIMER:</strong></p>
-            <ul>
-                <li><strong>StreamEar is NOT an official emergency alert system</strong></li>
-                <li><strong>Do NOT rely solely on StreamEar for life-safety decisions</strong></li>
-                <li><strong>In emergencies:</strong> Call local emergency services (911, 112, etc.)</li>
-                <li><strong>Always verify critical alerts through official government sources</strong></li>
-            </ul>
-        </div>
-        
-        <p>We are not responsible for delays, missed alerts, or inaccuracies during emergencies.</p>
-        
-        <h2>11. Privacy and Data</h2>
-        
-        <p>Your use of StreamEar is also governed by our <a href="privacy.html">Privacy Policy</a>. By using the App, you consent to the collection and use of information as described in the Privacy Policy.</p>
-        
-        <h2>12. Push Notifications</h2>
-        
-        <p>By enabling push notifications, you consent to receive alerts from StreamEar. Notifications may be sent at any time based on your preferences. You can disable notifications at any time in iOS Settings.</p>
-        
-        <h2>13. Changes to the Service</h2>
-        
-        <p>We reserve the right to:</p>
-        <ul>
-            <li>Modify, suspend, or discontinue any part of the App at any time</li>
-            <li>Change pricing or introduce subscription fees with 30 days' notice</li>
-            <li>Update features, content sources, or functionality</li>
-            <li>Limit access to certain features or regions</li>
-        </ul>
-        
-        <h2>14. Termination</h2>
-        
-        <h3>14.1 By You</h3>
-        <p>You may stop using the App at any time by uninstalling it from your device.</p>
-        
-        <h3>14.2 By Us</h3>
-        <p>We may suspend or terminate your access to the App if you violate these Terms or engage in harmful conduct.</p>
-        
-        <h2>15. Geographic Restrictions</h2>
-        
-        <p>StreamEar is available globally, but some features or content sources may be restricted in certain regions due to:</p>
-        <ul>
-            <li>Local laws and regulations</li>
-            <li>Content licensing restrictions</li>
-            <li>Technical limitations</li>
-        </ul>
-        
-        <h2>16. Third-Party Links</h2>
-        
-        <p>StreamEar may contain links to third-party websites or services. We are not responsible for the content, privacy practices, or terms of these external sites.</p>
-        
-        <h2>17. Governing Law</h2>
-        
-        <p>These Terms are governed by the laws of Kuwait. Any disputes shall be resolved in the courts of Kuwait, except where prohibited by local law (e.g., EU consumers may bring claims in their home country).</p>
-        
-        <h2>18. Dispute Resolution</h2>
-        
-        <h3>18.1 Informal Resolution</h3>
-        <p>Before filing a claim, you agree to contact us at <a href="mailto:support@streamear.app">support@streamear.app</a> to attempt to resolve the dispute informally.</p>
-        
-        <h3>18.2 Arbitration</h3>
-        <p>If informal resolution fails, disputes shall be resolved through binding arbitration, except where prohibited by law.</p>
-        
-        <h2>19. Changes to Terms</h2>
-        
-        <p>We may update these Terms at any time. We will notify you of significant changes by:</p>
-        <ul>
-            <li>In-app notification</li>
-            <li>Email (if you provided one)</li>
-            <li>Updating the "Last Updated" date above</li>
-        </ul>
-        
-        <p>Continued use of the App after changes constitutes acceptance of the new Terms.</p>
-        
-        <h2>20. Severability</h2>
-        
-        <p>If any provision of these Terms is found to be unenforceable, the remaining provisions will remain in full effect.</p>
-        
-        <h2>21. Entire Agreement</h2>
-        
-        <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and StreamEar regarding the use of the App.</p>
-        
-        <h2>22. Contact Information</h2>
-        
-        <p>If you have questions about these Terms, please contact us:</p>
-        
-        <div class="highlight">
-            <p><strong>Email:</strong> <a href="mailto:legal@streamear.app">legal@streamear.app</a></p>
-            <p><strong>Support:</strong> <a href="mailto:support@streamear.app">support@streamear.app</a></p>
-            <p><strong>Website:</strong> <a href="https://streamear.app">https://streamear.app</a></p>
-        </div>
-        
-        <h2>23. Apple App Store Terms</h2>
-        
-        <p>Additional terms apply when you download StreamEar from the Apple App Store:</p>
-        <ul>
-            <li>These Terms are between you and StreamEar, not Apple</li>
-            <li>Apple has no responsibility for the App or its content</li>
-            <li>Apple has no warranty obligations</li>
-            <li>Apple is not responsible for maintenance or support</li>
-            <li>You must comply with Apple's App Store Terms of Service</li>
-        </ul>
-        
-        <p style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e5e5; color: #86868b; font-size: 14px;">
-            © 2026 StreamEar. All rights reserved.
-        </p>
+<div class="container">
+    <header>
+        <h1>Terms of Use</h1>
+        <p class="subtitle">Last updated: May 23, 2026 · Effective: May 23, 2026</p>
+    </header>
+
+    <p>These Terms govern your use of StreamEar (the "App") across iOS, iPadOS, macOS, tvOS, and Android. By installing or using the App you agree to these Terms.</p>
+
+    <h2>1. The Service</h2>
+    <p>StreamEar aggregates publicly available news, security advisories, and natural-event data from 23+ sources (including news RSS feeds, USGS, NASA FIRMS, NASA EONET, OpenWeather) and applies AI translation and analysis. The App is provided "as is" for informational purposes only.</p>
+
+    <div class="important">
+        <p><strong>StreamEar is NOT an emergency service.</strong> Do not rely on it for life-safety decisions. Always consult official authorities (national meteorological agencies, civil defense, USGS, etc.) for emergency response.</p>
     </div>
+
+    <h2>2. Accounts</h2>
+    <p>StreamEar does not require user accounts. Your device is identified anonymously via APNs / FCM tokens or a locally generated UUID.</p>
+
+    <h2>3. Pro Subscription</h2>
+    <p>The App offers an optional auto-renewing subscription unlocking premium features:</p>
+    <ul>
+        <li><strong>Monthly</strong>: $2.99 USD or local equivalent</li>
+        <li><strong>Yearly</strong>: $29.99 USD or local equivalent (~17% savings)</li>
+        <li>Both plans include a <strong>1-month free trial</strong> for new subscribers</li>
+    </ul>
+    <p><strong>Premium features include:</strong> alert translation to 8 languages, AI strategic analysis, AI Geophysicist (30 fault analyses/day vs 3/day free), unlimited folders, archive of up to 1000 alerts, PDF export, AI Market Intelligence with history, and removal of any future ads.</p>
+
+    <h3>3.1 Billing</h3>
+    <ul>
+        <li>iOS / iPadOS / macOS / tvOS subscriptions are billed by Apple per Apple's standard policies.</li>
+        <li>Android subscriptions are billed by Google Play per Google's standard policies.</li>
+        <li>Auto-renews unless cancelled at least 24 hours before the period ends.</li>
+        <li>Renewal charges the same payment method on file with Apple / Google.</li>
+    </ul>
+
+    <h3>3.2 Cancellation and Refunds</h3>
+    <ul>
+        <li>Cancel anytime via <strong>iOS Settings → Apple ID → Subscriptions</strong> or <strong>Google Play → Subscriptions</strong>.</li>
+        <li>Cancellation takes effect at the end of the current billing period; no proration.</li>
+        <li>Refund requests are handled by Apple / Google. We have no authority to issue refunds directly.</li>
+    </ul>
+
+    <h3>3.3 Free Trial</h3>
+    <p>New subscribers receive 1 month free. If you don't cancel before the trial ends, you will be charged the regular subscription price. The trial is offered once per Apple ID / Google account.</p>
+
+    <h2>4. Acceptable Use</h2>
+    <p>You agree NOT to:</p>
+    <ul>
+        <li>Reverse engineer, decompile, or attempt to extract the source code (other than where permitted by law).</li>
+        <li>Use the App to harass, defame, or harm any individual or group.</li>
+        <li>Republish or commercialise the AI-generated content as a competing service.</li>
+        <li>Bypass quota limits or paywalls.</li>
+        <li>Use the App for any unlawful purpose.</li>
+    </ul>
+
+    <h2>5. Content and Intellectual Property</h2>
+    <p>News content shown in the App is the property of its original publishers (cited in each alert). StreamEar provides links and brief excerpts under fair-use / fair-dealing principles. The App's UI, code, AI prompts, and 3D Threat Globe rendering are © 2026 Serhan Ucar.</p>
+
+    <h2>6. AI-Generated Content Disclaimer</h2>
+    <p>The App displays AI-generated translations, strategic analysis, fault-line analysis, and market correlations produced by Google Gemini. AI output may be inaccurate, incomplete, or out of date. <strong>Do not use AI Geophysicist analysis for actual seismic hazard decisions</strong>; consult licensed geologists. <strong>Do not use Market Intelligence as investment advice</strong>; consult licensed financial advisors.</p>
+
+    <h2>7. Public Data Sources</h2>
+    <p>Earthquake data comes from USGS. Wildfire data comes from NASA FIRMS. Severe-weather and natural-event data comes from NASA EONET. Weather data comes from OpenWeather. Market data comes from Alpha Vantage. Their respective terms apply. We attribute these sources in-app.</p>
+
+    <h2>8. Modifications to the Service</h2>
+    <p>We may add, remove, or change features at any time. If a material feature you paid for via Pro is removed, you may request a pro-rated refund through Apple / Google.</p>
+
+    <h2>9. Termination</h2>
+    <p>You can stop using the App at any time by uninstalling it. We can suspend or terminate access if you violate these Terms.</p>
+
+    <h2>10. Liability Limitations</h2>
+    <p>To the maximum extent permitted by law:</p>
+    <ul>
+        <li>The App is provided "AS IS" without warranties of any kind.</li>
+        <li>We are not liable for any indirect, incidental, or consequential damages arising from your use of the App.</li>
+        <li>Our total cumulative liability shall not exceed the amount you paid for Pro in the 12 months prior to the claim, or $100, whichever is greater.</li>
+        <li>We are not liable for losses caused by acting (or failing to act) on news content, AI analysis, or push notifications. See §1 disclaimer.</li>
+    </ul>
+
+    <h2>11. Indemnification</h2>
+    <p>You agree to indemnify Serhan Ucar against any third-party claim arising from your misuse of the App or violation of these Terms.</p>
+
+    <h2>12. Governing Law and Disputes</h2>
+    <p>These Terms are governed by the laws of the State of Kuwait. Any dispute that cannot be resolved by negotiation will be submitted to the competent courts of Kuwait City.</p>
+    <p>If you are a consumer resident in the EU, UK, or Turkey, you retain the protections of your local mandatory consumer-law provisions, including the right to bring claims in your local courts.</p>
+
+    <h2>13. Apple-Specific Acknowledgement (iOS / iPadOS / macOS / tvOS)</h2>
+    <p>Per Apple's standard EULA addendum:</p>
+    <ul>
+        <li>These Terms are between you and Serhan Ucar, NOT with Apple.</li>
+        <li>Apple is a third-party beneficiary of this EULA.</li>
+        <li>Apple has no obligation to provide maintenance and support.</li>
+        <li>Apple is not responsible for any product liability claims, consumer claims, or intellectual property claims.</li>
+        <li>You represent you are not in a country subject to a US Government embargo or designated as a "terrorist-supporting" country.</li>
+    </ul>
+
+    <h2>14. Google Play-Specific Acknowledgement (Android)</h2>
+    <p>Per Google Play Developer Distribution Agreement, you acknowledge that Google is not a party to this agreement and is not responsible for the App or its content.</p>
+
+    <h2>15. Changes to these Terms</h2>
+    <p>We may update these Terms. Material changes will be announced via in-app banner. Continued use of the App after such an announcement constitutes acceptance of the new Terms.</p>
+
+    <h2>16. Contact</h2>
+    <p>Questions about these Terms: <a href="mailto:support@streamear.app">support@streamear.app</a></p>
+    <p>Operator: Serhan Ucar · Block 1, Street 125, Bldg 184, Apt 23, Al Farwaniyah, Kuwait</p>
+
+    <div class="footer">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <span>© 2026 StreamEar. All rights reserved.</span>
+    </div>
+</div>
 </body>
 </html>

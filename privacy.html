@@ -3,254 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - StreamEar</title>
+    <title>Privacy Policy — StreamEar</title>
+    <meta name="description" content="StreamEar privacy policy covering iOS, iPadOS, macOS, tvOS, Android. Data collection, third-party services, subscriptions, deletion rights.">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        :root {
+            --bg: #050C1A;
+            --panel: #0D1B35;
+            --text: #ffffff;
+            --muted: #8899BB;
+            --accent: #F5821F;
+            --link: #5AC8FA;
+            --border: rgba(74, 107, 170, 0.2);
         }
-        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+            font-family: 'IBM Plex Mono', monospace, system-ui;
+            background: var(--bg);
+            color: var(--text);
             line-height: 1.6;
-            color: #1d1d1f;
-            background: #f5f5f7;
-            padding: 20px;
+            padding: 40px 20px;
         }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: white;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        .container { max-width: 820px; margin: 0 auto; }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
         }
-        
         h1 {
-            font-size: 36px;
-            font-weight: 700;
-            margin-bottom: 10px;
-            color: #1d1d1f;
-        }
-        
-        .last-updated {
-            color: #86868b;
-            font-size: 14px;
-            margin-bottom: 30px;
-        }
-        
-        h2 {
-            font-size: 24px;
+            font-size: 28px;
             font-weight: 600;
-            margin-top: 40px;
-            margin-bottom: 15px;
-            color: #1d1d1f;
-        }
-        
-        h3 {
-            font-size: 18px;
-            font-weight: 600;
-            margin-top: 25px;
-            margin-bottom: 12px;
-            color: #1d1d1f;
-        }
-        
-        p {
-            margin-bottom: 15px;
-            color: #1d1d1f;
-        }
-        
-        ul {
-            margin-bottom: 15px;
-            margin-left: 20px;
-        }
-        
-        li {
             margin-bottom: 8px;
-            color: #1d1d1f;
         }
-        
-        a {
-            color: #0071e3;
-            text-decoration: none;
+        .subtitle { color: var(--muted); font-size: 13px; }
+        h2 {
+            font-size: 18px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--accent);
         }
-        
-        a:hover {
-            text-decoration: underline;
+        h3 {
+            font-size: 15px;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            color: var(--text);
         }
-        
-        .highlight {
-            background: #f5f5f7;
-            padding: 15px;
-            border-radius: 8px;
-            margin: 20px 0;
+        p, ul, ol { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; }
+        li { margin-bottom: 6px; }
+        a { color: var(--link); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        strong { color: var(--text); }
+        code {
+            background: var(--panel);
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 12px;
         }
-        
-        @media (max-width: 768px) {
-            .container {
-                padding: 20px;
-            }
-            
-            h1 {
-                font-size: 28px;
-            }
-            
-            h2 {
-                font-size: 20px;
-            }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
         }
+        .footer a { margin: 0 10px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 13px;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        th { color: var(--accent); font-weight: 500; }
+        td { color: var(--muted); }
     </style>
 </head>
 <body>
-    <div class="container">
+<div class="container">
+    <header>
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last Updated: April 18, 2026</p>
-        
-        <p>StreamEar ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our iOS application.</p>
-        
-        <h2>1. Information We Collect</h2>
-        
-        <h3>1.1 Information You Provide</h3>
-        <ul>
-            <li><strong>Location Preferences:</strong> You may select geographic regions of interest to receive relevant alerts</li>
-            <li><strong>Notification Preferences:</strong> Settings for push notifications and alert types</li>
-            <li><strong>App Settings:</strong> Language preferences, voice settings, and other customization options</li>
-        </ul>
-        
-        <h3>1.2 Automatically Collected Information</h3>
-        <ul>
-            <li><strong>Device Information:</strong> Device model, operating system version, and unique device identifiers</li>
-            <li><strong>Usage Data:</strong> App features used, alerts viewed, and interaction patterns</li>
-            <li><strong>Performance Data:</strong> Crash reports and performance metrics to improve app stability</li>
-        </ul>
-        
-        <h3>1.3 Information We Do NOT Collect</h3>
-        <p>We do <strong>not</strong> collect:</p>
-        <ul>
-            <li>Your precise GPS location</li>
-            <li>Personal identifiable information (name, email, phone number)</li>
-            <li>Payment information (free app)</li>
-            <li>Contacts or photos</li>
-            <li>Browsing history outside the app</li>
-        </ul>
-        
-        <h2>2. How We Use Your Information</h2>
-        
-        <p>We use collected information to:</p>
-        <ul>
-            <li>Deliver real-time alerts relevant to your selected regions</li>
-            <li>Personalize your app experience</li>
-            <li>Send push notifications based on your preferences</li>
-            <li>Improve app performance and fix bugs</li>
-            <li>Analyze usage patterns to enhance features</li>
-            <li>Detect and prevent security threats</li>
-        </ul>
-        
-        <h2>3. Data Storage and Security</h2>
-        
-        <h3>3.1 Local Storage</h3>
-        <p>Most data is stored locally on your device using SwiftData and is never transmitted to our servers:</p>
-        <ul>
-            <li>Alert history</li>
-            <li>Saved alerts</li>
-            <li>Read/unread status</li>
-            <li>App settings</li>
-        </ul>
-        
-        <h3>3.2 Cloud Services</h3>
-        <p>We use the following third-party services:</p>
-        <ul>
-            <li><strong>Supabase:</strong> Backend database for alert distribution (hosted in US data centers)</li>
-            <li><strong>Cloudflare Workers:</strong> Real-time alert processing and delivery</li>
-            <li><strong>Apple Push Notification Service (APNs):</strong> Push notification delivery</li>
-        </ul>
-        
-        <h3>3.3 Security Measures</h3>
-        <ul>
-            <li>End-to-end encryption for data transmission</li>
-            <li>Secure API authentication</li>
-            <li>Regular security audits</li>
-            <li>No sale of user data to third parties</li>
-        </ul>
-        
-        <h2>4. Third-Party Services</h2>
-        
-        <p>We integrate with the following services:</p>
-        
-        <h3>4.1 Content Sources</h3>
-        <p>We aggregate publicly available information from:</p>
-        <ul>
-            <li>News RSS feeds (Reuters, BBC, France24, DW News, etc.)</li>
-            <li>Social media APIs (X/Twitter via twitterapi.io)</li>
-            <li>Public emergency alert systems</li>
-        </ul>
-        
-        <h3>4.2 AI Processing</h3>
-        <ul>
-            <li><strong>Google Gemini API:</strong> Alert classification and translation (data not retained by Google)</li>
-        </ul>
-        
-        <h2>5. Push Notifications</h2>
-        
-        <p>Push notifications are delivered via Apple's Push Notification Service (APNs). We only send notifications for:</p>
-        <ul>
-            <li>Breaking news alerts matching your region preferences</li>
-            <li>Critical emergency notifications (when enabled)</li>
-            <li>Pattern detection insights (optional)</li>
-        </ul>
-        
-        <p>You can disable notifications at any time in iOS Settings → StreamEar → Notifications.</p>
-        
-        <h2>6. Data Retention</h2>
-        
-        <ul>
-            <li><strong>Local Device Data:</strong> Retained until you delete the app or manually clear data</li>
-            <li><strong>Server-Side Alerts:</strong> Stored for 90 days, then automatically deleted</li>
-            <li><strong>Usage Analytics:</strong> Aggregated and anonymized after 30 days</li>
-        </ul>
-        
-        <h2>7. Your Rights</h2>
-        
-        <p>You have the right to:</p>
-        <ul>
-            <li><strong>Access:</strong> View all locally stored data within the app</li>
-            <li><strong>Delete:</strong> Clear all app data via Settings → Data Management</li>
-            <li><strong>Control:</strong> Manage notification preferences and region filters</li>
-            <li><strong>Opt-Out:</strong> Disable analytics in app settings</li>
-        </ul>
-        
-        <h2>8. Children's Privacy</h2>
-        
-        <p>StreamEar is not intended for users under 13 years of age. We do not knowingly collect information from children. If you believe a child has provided us with personal information, please contact us immediately.</p>
-        
-        <h2>9. International Users</h2>
-        
-        <p>StreamEar is available globally. By using the app, you consent to the transfer and processing of your data in the United States, where our servers are located. We comply with applicable data protection laws, including GDPR for European users.</p>
-        
-        <h2>10. Changes to This Policy</h2>
-        
-        <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via:</p>
-        <ul>
-            <li>In-app notification</li>
-            <li>Updated "Last Modified" date at the top of this page</li>
-        </ul>
-        
-        <p>Continued use of the app after changes constitutes acceptance of the updated policy.</p>
-        
-        <h2>11. Contact Us</h2>
-        
-        <p>If you have questions about this Privacy Policy or our data practices, please contact us:</p>
-        
-        <div class="highlight">
-            <p><strong>Email:</strong> <a href="mailto:privacy@streamear.app">privacy@streamear.app</a></p>
-            <p><strong>Website:</strong> <a href="https://streamear.app">https://streamear.app</a></p>
-        </div>
-        
-        <p style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e5e5; color: #86868b; font-size: 14px;">
-            © 2026 StreamEar. All rights reserved.
-        </p>
+        <p class="subtitle">Last updated: May 23, 2026 · Effective: May 23, 2026</p>
+    </header>
+
+    <p>StreamEar (the "App") respects your privacy. This policy explains what data we collect, why, how it is processed, and your rights — across iOS, iPadOS, macOS, tvOS, and Android.</p>
+
+    <p><strong>Operator:</strong> Serhan Ucar (sole developer) — <a href="mailto:support@streamear.app">support@streamear.app</a><br>
+       <strong>Apps:</strong> StreamEar for iPhone, iPad, Apple TV, macOS, Android.</p>
+
+    <h2>1. Data We Collect</h2>
+
+    <h3>1.1 Anonymous device identifiers</h3>
+    <ul>
+        <li><strong>APNs token</strong> (iOS / iPadOS / macOS) — used to deliver push notifications.</li>
+        <li><strong>FCM registration token</strong> (Android) — same purpose, via Firebase Cloud Messaging.</li>
+        <li><strong>Anonymous UUID</strong> (macOS / tvOS without push) — generated locally for per-device features like AI quota tracking.</li>
+    </ul>
+    <p>These identifiers do not contain your name, email, or any personal information. They are stored in our Supabase backend so the server can route the right notification to the right device.</p>
+
+    <h3>1.2 User preferences (synced to our backend)</h3>
+    <ul>
+        <li>Preferred language for AI translation (one of 8 supported languages).</li>
+        <li>Notification severity / region / quiet hours preferences.</li>
+        <li>Keyword filters you add.</li>
+        <li>Folders and favorite alerts you save (per-device unless you sign in — currently no sign-in required).</li>
+    </ul>
+
+    <h3>1.3 App activity (analytics)</h3>
+    <ul>
+        <li>Crash reports via <strong>Firebase Crashlytics</strong> — anonymous, no personal info.</li>
+        <li>Aggregate counters: how many AI Geophysicist analyses were used today (for quota enforcement only).</li>
+    </ul>
+
+    <h3>1.4 Data we do NOT collect</h3>
+    <ul>
+        <li>❌ Your name, email, phone number, or any personal identifier.</li>
+        <li>❌ Your location (GPS or otherwise).</li>
+        <li>❌ Your contacts, photos, calendar, microphone, or camera.</li>
+        <li>❌ Browsing history or third-party app data.</li>
+        <li>❌ Financial data — payments are processed entirely by Apple / Google (see §5).</li>
+    </ul>
+
+    <h2>2. Third-Party Services</h2>
+    <table>
+        <tr><th>Service</th><th>Purpose</th><th>Data Shared</th></tr>
+        <tr><td>Supabase</td><td>Backend database (alerts, translations, push routing)</td><td>Device tokens, preferences, anonymous IDs. Hosted in US data centers.</td></tr>
+        <tr><td>Apple APNs</td><td>iOS / iPadOS / macOS push delivery</td><td>APNs token + payload</td></tr>
+        <tr><td>Google Firebase Cloud Messaging</td><td>Android push delivery</td><td>FCM token + payload</td></tr>
+        <tr><td>Google Firebase Crashlytics</td><td>Anonymous crash analytics</td><td>Stack traces, device model, OS version</td></tr>
+        <tr><td>Google Gemini API</td><td>AI translation, AI Geophysicist analysis, market intelligence</td><td>Alert title/summary text. Google states Gemini API does not retain data for training.</td></tr>
+        <tr><td>NASA FIRMS / EONET / USGS / OpenWeather / Alpha Vantage</td><td>Public data feeds (no auth)</td><td>None — we fetch public endpoints.</td></tr>
+    </table>
+    <p><strong>We do not sell your data to any third party.</strong></p>
+
+    <h2>3. Push Notifications</h2>
+    <p>Notifications are routed through APNs (Apple platforms) and FCM (Android). You can:</p>
+    <ul>
+        <li>Disable all notifications in <strong>OS Settings → StreamEar → Notifications</strong>.</li>
+        <li>Toggle severity / region / event filters inside the app's Settings.</li>
+        <li>Set quiet hours per device timezone.</li>
+    </ul>
+    <p>When notifications are disabled in OS settings, the server-side push system still respects this — your device token is marked inactive on first delivery failure.</p>
+
+    <h2>4. AI Translation, Analysis, and Geophysicist</h2>
+    <p>To translate alert titles and summaries into your preferred language and to generate AI analysis (strategic impact, fault-line analysis on earthquake taps, market correlation), the relevant text is sent to Google Gemini via our Supabase edge functions. We do not include your device token or any identifier in that request. The returned analysis is cached in our backend so repeated requests don't re-bill Gemini.</p>
+    <p>Per <a href="https://ai.google.dev/gemini-api/terms" target="_blank">Google's Gemini API terms</a>, paid API tier data is not used to train Google models.</p>
+
+    <h2>5. Subscriptions and Payments</h2>
+    <p>StreamEar offers an optional <strong>Pro</strong> subscription (monthly or yearly) unlocking translation, AI analysis, AI Geophysicist (30 analyses/day), unlimited folders, PDF export, and Market Intelligence.</p>
+    <ul>
+        <li><strong>iOS / iPadOS / macOS / tvOS</strong>: payments are processed by Apple via StoreKit. We never see your card, bank, or Apple ID.</li>
+        <li><strong>Android</strong>: payments are processed by Google Play Billing. Same — we never see payment data.</li>
+        <li>Subscription state is verified via Apple's <code>Transaction.currentEntitlements</code> or Google's billing client. We only store a boolean "isPro" flag.</li>
+        <li>Cancel anytime via <strong>iOS Settings → Apple ID → Subscriptions</strong> or <strong>Google Play → Subscriptions</strong>.</li>
+        <li>Refund requests are handled by Apple / Google per their policies.</li>
+    </ul>
+
+    <h2>6. Data Retention</h2>
+    <ul>
+        <li><strong>Local device data</strong> (SwiftData / Hive cache): retained until you uninstall the app.</li>
+        <li><strong>Server-side alerts</strong>: stored 90 days then auto-deleted.</li>
+        <li><strong>Device tokens</strong>: deleted from the server when the OS reports the token is invalid (uninstall, reset, or notifications-off failure).</li>
+        <li><strong>AI cache</strong> (translations, fault analyses): per-language cache, retained while the underlying alert is in our 90-day window.</li>
+        <li><strong>Crash reports</strong>: retained 30 days by Firebase Crashlytics.</li>
+    </ul>
+
+    <h2>7. Your Rights</h2>
+    <ul>
+        <li><strong>Access</strong>: email <a href="mailto:support@streamear.app">support@streamear.app</a> for a copy of any data tied to your device token.</li>
+        <li><strong>Delete</strong>: uninstall the app (clears local data) and email us with your device token if you want server records purged sooner than the automatic cycle.</li>
+        <li><strong>Account deletion</strong>: StreamEar has no user accounts. There is nothing to "log out" of. Uninstalling the app deletes your local data.</li>
+        <li><strong>Notification opt-out</strong>: disable in OS settings.</li>
+        <li><strong>Data portability</strong>: export your saved folders / favorites via the in-app PDF export feature.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>StreamEar is rated 17+ (App Store) / Mature 17+ (Google Play) because it shows news content covering war, terrorism, disasters, and other strong themes. We do not knowingly collect data from anyone under 13. If you believe a child has used the app, contact us and we will delete any associated device data.</p>
+
+    <h2>9. Security</h2>
+    <ul>
+        <li>All network traffic uses HTTPS / TLS 1.3.</li>
+        <li>Supabase backend uses Row-Level Security policies.</li>
+        <li>API keys (Gemini, OpenWeather, FIRMS, Alpha Vantage) are stored only in server-side Supabase secrets, never in the app binary.</li>
+        <li>Push notification tokens are stored hashed where possible.</li>
+    </ul>
+
+    <h2>10. International Transfers</h2>
+    <p>StreamEar operates from Kuwait. Backend services (Supabase, Firebase, Gemini) run on US-based infrastructure. By using StreamEar you consent to transferring the limited data described above to these jurisdictions.</p>
+
+    <h2>11. Changes to this Policy</h2>
+    <p>We may update this policy when we add new features or change service providers. Material changes will be announced via in-app banner or push notification. The "Last updated" date at the top reflects the most recent revision.</p>
+
+    <h2>12. Contact</h2>
+    <p>Questions, complaints, deletion requests: <a href="mailto:support@streamear.app">support@streamear.app</a></p>
+    <p>Operator: Serhan Ucar · Block 1, Street 125, Bldg 184, Apt 23, Al Farwaniyah, Kuwait</p>
+
+    <div class="footer">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <span>© 2026 StreamEar. All rights reserved.</span>
     </div>
+</div>
 </body>
 </html>
