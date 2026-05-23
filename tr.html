@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreamEar — Cebinde Küresel İstihbarat</title>
+<meta name="description" content="Gerçek zamanlı haberler, yapay zeka analizi, 3D Tehdit Küresi, AI Jeofizikçi, NASA yangın takibi. iPhone · iPad · Mac · Apple TV · Android.">
+<meta property="og:title" content="StreamEar — Cebinde Küresel İstihbarat">
+<meta property="og:description" content="Gerçek zamanlı haberler, yapay zeka analizi, 3D Tehdit Küresi, AI Jeofizikçi, NASA yangın takibi. iPhone · iPad · Mac · Apple TV · Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://streamear.app">
+<link rel="alternate" hreflang="en" href="https://streamear.app/">
+<link rel="alternate" hreflang="tr" href="https://streamear.app/tr.html">
+<link rel="alternate" hreflang="ar" href="https://streamear.app/ar.html">
+<link rel="alternate" hreflang="de" href="https://streamear.app/de.html">
+<link rel="alternate" hreflang="fr" href="https://streamear.app/fr.html">
+<link rel="alternate" hreflang="es" href="https://streamear.app/es.html">
+<link rel="alternate" hreflang="ru" href="https://streamear.app/ru.html">
+<link rel="alternate" hreflang="zh" href="https://streamear.app/zh.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --stream-orange: #F5821F;
+    --signal-cyan: #00E5FF;
+    --signal-green: #00ff88;
+    --dark-bg: #050C1A;
+    --dark-panel: #0D1B35;
+    --dark-panel-2: #11233F;
+    --text-primary: #ffffff;
+    --text-muted: #8899BB;
+    --grid-color: rgba(74, 107, 170, 0.05);
+    --border: rgba(74, 107, 170, 0.15);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'IBM Plex Mono', 'Noto Sans Arabic', 'Noto Sans SC', monospace;
+    background: var(--dark-bg);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    line-height: 1.55;
+}
+a { color: var(--stream-orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.grid-bg {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(90deg, var(--grid-color) 1px, transparent 1px),
+                linear-gradient(0deg, var(--grid-color) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: grid-scroll 20s linear infinite;
+    z-index: 0;
+    pointer-events: none;
+}
+@keyframes grid-scroll { 0% { transform: translate(0,0); } 100% { transform: translate(50px,50px); } }
+
+nav {
+    position: fixed; top: 0; width: 100%;
+    padding: 16px 32px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 100;
+    background: rgba(5, 12, 26, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+.logo {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+.logo span { color: var(--stream-orange); }
+.nav-right { display: flex; gap: 20px; align-items: center; }
+.nav-links { display: flex; gap: 18px; align-items: center; }
+.nav-links a { color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; transition: color .2s; }
+.nav-links a:hover { color: var(--stream-orange); text-decoration: none; }
+
+.lang-switcher { display: flex; gap: 6px; align-items: center; }
+.lang-link {
+    text-decoration: none;
+    font-size: 16px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    opacity: 0.5;
+    transition: opacity .2s;
+}
+.lang-link:hover { opacity: 1; text-decoration: none; }
+.lang-link.active { opacity: 1; background: rgba(245,130,31,0.15); }
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center;
+    padding: 130px 20px 60px;
+    z-index: 1;
+}
+.badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 12px;
+    background: rgba(0, 229, 255, 0.08);
+    border: 1px solid var(--signal-cyan);
+    border-radius: 100px;
+    color: var(--signal-cyan);
+    font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 24px;
+}
+.pulse { width: 8px; height: 8px; background: var(--signal-cyan); border-radius: 50%; animation: pulse 1.5s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+h1 {
+    font-family: 'Archivo Black', 'Noto Sans Arabic', 'Noto Sans SC', sans-serif;
+    font-size: clamp(36px, 8vw, 100px);
+    line-height: 0.95;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+}
+.accent-text { color: var(--stream-orange); }
+.subtitle { font-size: clamp(14px, 1.8vw, 18px); color: var(--text-muted); margin-bottom: 36px; max-width: 720px; letter-spacing: 0.3px; }
+
+.platforms-pills { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 28px; }
+.platform-badge {
+    padding: 7px 13px; background: var(--dark-panel);
+    border: 1px solid var(--border); border-radius: 100px;
+    font-size: 11px; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px;
+}
+
+.cta-group { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-bottom: 50px; z-index: 10; }
+.btn {
+    padding: 15px 30px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 1.5px;
+    border: none; cursor: pointer;
+    transition: all .3s; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 10px;
+}
+.btn-primary { background: var(--stream-orange); color: white; box-shadow: 0 0 30px rgba(245,130,31,.3); }
+.btn-primary:hover { box-shadow: 0 0 50px rgba(245,130,31,.6); transform: translateY(-2px); text-decoration: none; }
+.btn-secondary { background: transparent; color: var(--text-primary); border: 1px solid var(--text-muted); }
+.btn-secondary:hover { border-color: var(--stream-orange); color: var(--stream-orange); text-decoration: none; }
+
+.stats-ticker {
+    width: 100%; display: flex; justify-content: center;
+    gap: clamp(20px, 6vw, 80px);
+    padding: 28px 20px;
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    background: var(--dark-panel);
+    margin-top: 30px;
+}
+.stat { text-align: center; }
+.stat-number { font-family: 'Archivo Black', sans-serif; font-size: clamp(26px, 3.5vw, 42px); color: var(--signal-green); line-height: 1; }
+.stat-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.2px; margin-top: 6px; }
+
+section { padding: 90px 32px; max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
+.section-eyebrow { font-size: 11px; color: var(--stream-orange); text-transform: uppercase; letter-spacing: 3px; text-align: center; margin-bottom: 14px; }
+.section-title { font-family: 'Archivo Black', 'Noto Sans Arabic', 'Noto Sans SC', sans-serif; font-size: clamp(30px, 4.5vw, 54px); text-transform: uppercase; letter-spacing: -1.5px; margin-bottom: 22px; text-align: center; line-height: 1.05; }
+.section-sub { text-align: center; color: var(--text-muted); font-size: 15px; max-width: 680px; margin: 0 auto 50px; }
+
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+.feature-card { background: var(--dark-panel); padding: 28px; border: 1px solid var(--border); transition: all .4s; position: relative; overflow: hidden; border-radius: 6px; }
+.feature-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--stream-orange); opacity: 0; transition: opacity .4s; }
+.feature-card:hover { border-color: var(--stream-orange); transform: translateY(-4px); }
+.feature-card:hover::before { opacity: 1; }
+.feature-icon { font-size: 28px; margin-bottom: 14px; display: block; }
+.feature-title { font-size: 15px; font-weight: 600; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.4px; }
+.feature-desc { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
+
+.connect-section { background: linear-gradient(180deg, transparent 0%, rgba(0,229,255,0.04) 50%, transparent 100%); }
+.connect-lead { font-size: clamp(15px, 1.6vw, 18px); color: var(--text-primary); max-width: 820px; margin: 0 auto 50px; text-align: center; line-height: 1.7; }
+.connect-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.connect-card { background: var(--dark-panel-2); padding: 26px; border-left: 3px solid var(--signal-cyan); border-radius: 4px; }
+.connect-card .num { font-family: 'Archivo Black', sans-serif; font-size: 14px; color: var(--signal-cyan); letter-spacing: 1px; margin-bottom: 8px; }
+.connect-card .title { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.connect-card .desc { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
+
+.layers-section { background: linear-gradient(180deg, transparent 0%, rgba(13,27,53,.5) 50%, transparent 100%); }
+.layer-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.layer-pill { background: var(--dark-panel-2); border: 1px solid var(--border); padding: 14px 16px; border-radius: 8px; display: flex; align-items: center; gap: 12px; }
+.layer-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; box-shadow: 0 0 12px currentColor; }
+.layer-name { font-size: 13px; font-weight: 500; }
+.layer-source { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.8px; margin-top: 2px; }
+
+.platforms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; margin-top: 40px; }
+.platform-card { text-align: center; padding: 28px 20px; background: var(--dark-panel); border: 1px solid var(--border); border-radius: 6px; }
+.platform-card .icon { font-size: 36px; margin-bottom: 12px; display: block; }
+.platform-card .name { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+.platform-card .sub { font-size: 11px; color: var(--text-muted); margin-top: 6px; letter-spacing: 0.5px; }
+
+.cta-section { text-align: center; padding: 90px 32px; background: linear-gradient(180deg, transparent 0%, rgba(245,130,31,.05) 50%, transparent 100%); }
+.cta-section h2 { font-family: 'Archivo Black', 'Noto Sans Arabic', 'Noto Sans SC', sans-serif; font-size: clamp(30px, 5.5vw, 60px); text-transform: uppercase; letter-spacing: -1.5px; margin-bottom: 20px; }
+.cta-section p { color: var(--text-muted); margin-bottom: 38px; font-size: 15px; max-width: 720px; margin-left: auto; margin-right: auto; }
+
+footer { padding: 50px 32px 35px; text-align: center; border-top: 1px solid var(--border); background: var(--dark-bg); position: relative; z-index: 1; }
+.footer-links { display: flex; justify-content: center; gap: 26px; margin-bottom: 22px; flex-wrap: wrap; }
+.footer-links a { color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.footer-links a:hover { color: var(--stream-orange); text-decoration: none; }
+.footer-copy { color: var(--text-muted); font-size: 11px; letter-spacing: 0.4px; line-height: 1.7; }
+
+@media (max-width: 768px) {
+    nav { padding: 12px 16px; }
+    .nav-links { display: none; }
+    section { padding: 60px 18px; }
+    .stats-ticker { flex-direction: column; gap: 22px; }
+    .cta-group { flex-direction: column; width: 100%; }
+    .btn { width: 100%; justify-content: center; }
+}
+
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+
+<nav>
+    <div class="logo">STREAM<span>EAR</span></div>
+    <div class="nav-right">
+        <div class="nav-links">
+            <a href="#features">Özellikler</a>
+            <a href="#connect">Bağlantı</a>
+            <a href="#layers">Katmanlar</a>
+            <a href="#platforms">Platformlar</a>
+            <a href="privacy.html">Gizlilik</a>
+            <a href="terms.html">Koşullar</a>
+        </div>
+        <div class="lang-switcher"><a href="/" class="lang-link" hreflang="en" title="English">🇬🇧</a><a href="/tr.html" class="lang-link active" hreflang="tr" title="Türkçe">🇹🇷</a><a href="/ar.html" class="lang-link" hreflang="ar" title="العربية">🇸🇦</a><a href="/de.html" class="lang-link" hreflang="de" title="Deutsch">🇩🇪</a><a href="/fr.html" class="lang-link" hreflang="fr" title="Français">🇫🇷</a><a href="/es.html" class="lang-link" hreflang="es" title="Español">🇪🇸</a><a href="/ru.html" class="lang-link" hreflang="ru" title="Русский">🇷🇺</a><a href="/zh.html" class="lang-link" hreflang="zh" title="中文">🇨🇳</a></div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="badge">
+        <span class="pulse"></span>
+        <span>CANLI · 23+ Kaynak · 8 Dil</span>
+    </div>
+    <h1>Küresel<br><span class="accent-text">İstihbarat.</span><br>Cebinde.</h1>
+    <p class="subtitle">Gerçek zamanlı haberler, yapay zeka analizi, 3D Tehdit Küresi, NASA yangın takibi, USGS depremleri, AI Jeofizikçi. Ana akım medyadan saatler önce öğren.</p>
+
+    <div class="platforms-pills">
+        <span class="platform-badge">📱 iPhone</span>
+        <span class="platform-badge">📲 iPad</span>
+        <span class="platform-badge">💻 Mac</span>
+        <span class="platform-badge">📺 Apple TV</span>
+        <span class="platform-badge">🤖 Android</span>
+    </div>
+
+    <div class="cta-group">
+        <a href="#" class="btn btn-primary">App Store →</a>
+        <a href="#" class="btn btn-secondary">Google Play →</a>
+    </div>
+
+    <div class="stats-ticker">
+        <div class="stat"><div class="stat-number">23+</div><div class="stat-label">Kaynak</div></div>
+        <div class="stat"><div class="stat-number">8</div><div class="stat-label">Dil</div></div>
+        <div class="stat"><div class="stat-number">5</div><div class="stat-label">Platform</div></div>
+        <div class="stat"><div class="stat-number">449</div><div class="stat-label">Nükleer Tesis</div></div>
+    </div>
+</section>
+
+<section id="features">
+    <div class="section-eyebrow">Yetenekler</div>
+    <h2 class="section-title">Neler Var</h2>
+    <p class="section-sub">Her özellik hızlı, derinlemesine, çok kaynaklı durumsal farkındalık için tasarlandı.</p>
+    <div class="feature-grid">
+        <div class="feature-card"><span class="feature-icon">🌍</span><div class="feature-title">3D Tehdit Küresi</div><div class="feature-desc">SceneKit ile çizilmiş Dünya, şiddet renkli uyarı noktaları, ilişkili olaylar arasında büyük daire arkları, fay hattı katmanları, gece/gündüz dokuları, dönüş kontrolü.</div></div>
+        <div class="feature-card"><span class="feature-icon">🤖</span><div class="feature-title">AI Jeofizikçi</div><div class="feature-desc">Bir depreme dokun → AI ilişkili fayı, kayma modunu, komşu faylara stres transferini, 24 saatlik artçı olasılığını verir. 8 dilde.</div></div>
+        <div class="feature-card"><span class="feature-icon">📊</span><div class="feature-title">Stratejik AI Analizi</div><div class="feature-desc">Her son dakika uyarısı 4 boyutlu AI dosyası alır: askeri, siyasi, ekonomik, sivil etki. Arka planda Gemini 2.5 Flash Lite.</div></div>
+        <div class="feature-card"><span class="feature-icon">🔔</span><div class="feature-title">Akıllı Bildirimler</div><div class="feature-desc">Dilinde bildirimler, şiddet/bölge/anahtar kelimeye göre filtreli, sessiz saatler ile. Pil dostu, sunucu tarafı dedup.</div></div>
+        <div class="feature-card"><span class="feature-icon">📈</span><div class="feature-title">Pazar İstihbaratı</div><div class="feature-desc">Savunma hisseleri, endeksler, emtialar. AI piyasayı son dakika uyarılarıyla ilişkilendirir. Her rapor PDF olarak dışa aktarılır.</div></div>
+        <div class="feature-card"><span class="feature-icon">🛰️</span><div class="feature-title">9 Küresel Cephe</div><div class="feature-desc">Doğu Avrupa, Orta Doğu, Doğu Asya, Güney Asya, Afrika, Amerika için önceden gruplandırılmış görünümler. Her cephe için mini harita.</div></div>
+    </div>
+</section>
+
+<section id="connect" class="connect-section">
+    <div class="section-eyebrow">Diğerlerinin Kaçırdığını Gör</div>
+    <h2 class="section-title">Noktaları Birleştir</h2>
+    <p class="connect-lead">Bir ülkede protesto. Diğerinde piyasa çöküşü. Volkan uyarısı. Siber saldırı. Üç haber döngüsü, üç silo. StreamEar hepsini tek tuvale getirir — ve kimsenin çizmediği çizgileri sana gösterir.</p>
+    <div class="connect-grid">
+        <div class="connect-card"><div class="num">01 ━━</div><div class="title">Aynı Kategori, Farklı Ülke</div><div class="desc">İki siber saldırı, ters yarımkürelerde, aynı gün, aynı saldırı ailesi — StreamEar 3D küre üzerinde aralarına bir yay çizer, deseni kaçırmak imkansız.</div></div>
+        <div class="connect-card"><div class="num">02 ━━</div><div class="title">Coğrafi Küme Tespiti</div><div class="desc">500 km yarıçapta 4 saat içinde 5 yüksek şiddetli uyarı? Pattern Detection v61 bunun neden önemli olduğunu AI ile açıklayan Aktif Desen kartı çıkarır.</div></div>
+        <div class="connect-card"><div class="num">03 ━━</div><div class="title">Deprem → Fay → Tarih</div><div class="desc">Herhangi bir depreme dokun → AI Jeofizikçi fayı isimlendirir, üzerindeki geçmiş mega olayları gösterir, 4 komşu faya stres kaymasını hesaplar, artçı olasılığını öngörür.</div></div>
+        <div class="connect-card"><div class="num">04 ━━</div><div class="title">Piyasa Hareketi → Uyarı Eşleşmesi</div><div class="desc">Bir savunma hissesi pre-market'te %4 sıçradı. StreamEar ilişkilendirir: 6 saat önce izlediğin bölgede bir füze testi. AI nedensel zinciri güven skoruyla açıklar.</div></div>
+    </div>
+</section>
+
+<section id="layers" class="layers-section">
+    <div class="section-eyebrow">Harita · Küre Katmanları</div>
+    <h2 class="section-title">Her Katman Canlı</h2>
+    <p class="section-sub">Bu açık veri katmanlarının herhangi bir kombinasyonunu 2D harita veya 3D küre üzerinde istif et.</p>
+    <div class="layer-list">
+        <div class="layer-pill"><span class="layer-dot" style="background:#FF2D4B;"></span><div><div class="layer-name">Haber Uyarıları</div><div class="layer-source">23+ RSS · AI puanlı</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#FF7B00;"></span><div><div class="layer-name">Depremler</div><div class="layer-source">USGS · M2.5+ gerçek zamanlı</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#FF3B30;"></span><div><div class="layer-name">Aktif Yangınlar</div><div class="layer-source">NASA FIRMS · VIIRS</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#007AFF;"></span><div><div class="layer-name">Aşırı Olaylar</div><div class="layer-source">NASA EONET · 10 kategori</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#00E5FF;"></span><div><div class="layer-name">Nükleer Tesisler</div><div class="layer-source">449 dünya çapında · patlama hesabı</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#B66DFF;"></span><div><div class="layer-name">Boğazlar</div><div class="layer-source">18 deniz · Hürmüz, Süveyş</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#FF1F44;"></span><div><div class="layer-name">Aktif Faylar</div><div class="layer-source">52 çizgi · GEM veritabanı</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#5AC8FA;"></span><div><div class="layer-name">CBRN Yayılım</div><div class="layer-source">Pasquill-Gifford plume</div></div></div>
+        <div class="layer-pill"><span class="layer-dot" style="background:#20B2AA;"></span><div><div class="layer-name">Hava Katmanı</div><div class="layer-source">OpenWeather · kararlılık sınıfı</div></div></div>
+    </div>
+</section>
+
+<section id="platforms">
+    <div class="section-eyebrow">Çoklu Platform Yerel</div>
+    <h2 class="section-title">Her Yerde<br>Senin Olduğun</h2>
+    <p class="section-sub">Her platforma yerel inşa edildi. Aynı backend, aynı zeka, mükemmel uyarlanmış UI.</p>
+    <div class="platforms-grid">
+        <div class="platform-card"><span class="icon">📱</span><div class="name">iPhone</div><div class="sub">iOS 17+ · SwiftUI</div></div>
+        <div class="platform-card"><span class="icon">📲</span><div class="name">iPad</div><div class="sub">Adaptif kenar çubuğu</div></div>
+        <div class="platform-card"><span class="icon">💻</span><div class="name">Mac</div><div class="sub">Yerel macOS 14+</div></div>
+        <div class="platform-card"><span class="icon">📺</span><div class="name">Apple TV</div><div class="sub">tvOS 17+ · Odak UI</div></div>
+        <div class="platform-card"><span class="icon">🤖</span><div class="name">Android</div><div class="sub">Flutter · 8+ cihaz</div></div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <h2>3 Saat <span class="accent-text">Önde Ol.</span></h2>
+    <p>Ücretsiz indir. Pro abonelik AI analizini, AI Jeofizikçiyi (30 analiz/gün), çeviriyi ve daha fazlasını açar.</p>
+    <div class="cta-group" style="justify-content: center;">
+        <a href="#" class="btn btn-primary">iOS için İndir</a>
+        <a href="#" class="btn btn-secondary">Android için İndir</a>
+    </div>
+</section>
+
+<footer>
+    <div class="logo" style="margin-bottom: 20px;">STREAM<span>EAR</span></div>
+    <div class="footer-links">
+        <a href="#features">Özellikler</a>
+        <a href="#connect">Bağlantı</a>
+        <a href="#layers">Katmanlar</a>
+        <a href="#platforms">Platformlar</a>
+        <a href="privacy.html">Gizlilik</a>
+        <a href="terms.html">Koşullar</a>
+        <a href="mailto:support@streamear.app">İletişim</a>
+    </div>
+    <div class="footer-copy">
+        © 2026 StreamEar. Tüm hakları saklıdır.<br>
+        Kuveyt'ten yürütülür · support@streamear.app
+    </div>
+</footer>
+</body>
+</html>
